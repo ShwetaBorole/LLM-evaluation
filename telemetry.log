@@ -1,0 +1,9 @@
+2026-04-23T10:00:01Z [SYSTEM] Booting hardware version v4.2...
+2026-04-23T10:00:05Z [SYSTEM] Internal self-test passed.
+2026-04-23T10:00:10Z [NETWORK] Connected to Gateway_09.
+2026-04-23T10:05:00Z [TELEMETRY] heartbeat | batt: 0.98 | temp: 22.1C
+2026-04-23T10:06:00Z [TELEMETRY] heartbeat | batt: 0.97 | temp: 22.2C
+2026-04-23T10:07:00Z [TELEMETRY] heartbeat | batt: 0.97 | temp: 22.1C
+2026-04-23T10:08:00Z [TELEMETRY] heartbeat | batt: 0.96 | temp: 22.3C
+2026-04-23T10:08:15Z [DATA] data_payload | sensor_id: A1 | val: 402.1
+2026-04-23T10:09:00Z [TELEMETRY] heartbeat | batt: 0.95 | temp: 22.4C
